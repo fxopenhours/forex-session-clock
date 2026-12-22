@@ -1,2 +1,3 @@
-# forex-session-clock
-Dependency-free forex market hours and session clock with automatic DST. Live reference: https://fxopenhours.com/
+# Forex Session Clock
+
+Temporary edit to capture update endpoint.
