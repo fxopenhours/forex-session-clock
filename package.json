@@ -1,0 +1,27 @@
+{
+  "name": "forex-session-clock",
+  "version": "1.0.0",
+  "description": "Dependency-free forex market hours and session overlap clock with automatic DST.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "scripts": {
+    "status": "node examples/status.js",
+    "status:py": "python python/forex_session_clock.py"
+  },
+  "keywords": [
+    "forex",
+    "market-hours",
+    "trading-sessions",
+    "dst",
+    "london",
+    "new-york"
+  ],
+  "author": "FxOpenHours",
+  "license": "MIT",
+  "homepage": "https://fxopenhours.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fxopenhours/forex-session-clock.git"
+  }
+}
